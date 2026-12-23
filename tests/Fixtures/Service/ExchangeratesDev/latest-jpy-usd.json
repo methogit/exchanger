@@ -1,0 +1,9 @@
+{
+    "success": true,
+    "data": {
+        "base": "JPY",
+        "quote": "USD",
+        "rate": 0.006184911537210283,
+        "as_of": "2026-12-22T00:00:00Z"
+    }
+}

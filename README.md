@@ -138,6 +138,7 @@ Exchanger ships 30+ exchange rate provider implementations. Each is registered i
 | currencylayer (direct)                   | `currency_layer`               | USD (free), * (paid) | *     | Yes        |
 | Exchange Rates Data (APILayer)           | `apilayer_exchange_rates_data` | USD (free), * (paid) | *     | Yes        |
 | exchangerate.host                        | `exchangeratehost`             | *                    | *     | Yes        |
+| exchangerates.dev                        | `exchangerates_dev`            | *                    | *     | Yes        |
 | exchangeratesapi (direct)                | `exchange_rates_api`           | USD (free), * (paid) | *     | Yes        |
 | Fixer (APILayer)                         | `apilayer_fixer`               | EUR (free), * (paid) | *     | Yes        |
 | Fixer (direct)                           | `fixer`                        | EUR (free), * (paid) | *     | Yes        |
