@@ -1,0 +1,15 @@
+{
+    "success": true,
+    "data": {
+        "requested_date": "2026-12-19",
+        "base": "GBP",
+        "as_of": "2026-12-19T00:00:00Z",
+        "rates": {
+            "JPY": 206.65591184
+        },
+        "fallback_dates": {
+            "GBP": "2026-12-18",
+            "JPY": "2026-12-18"
+        }
+    }
+}

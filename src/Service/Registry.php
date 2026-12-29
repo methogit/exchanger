@@ -62,6 +62,7 @@ final class Registry
             'apilayer_exchange_rates_data' => ApiLayer\ExchangeRatesData::class,
             'unirate_api' => UniRateApi::class,
             'all_rates_today' => AllRatesToday::class,
+            'exchangerates_dev' => ExchangeratesDev::class,
         ];
     }
 }

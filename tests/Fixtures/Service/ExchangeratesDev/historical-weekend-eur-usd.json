@@ -1,0 +1,14 @@
+{
+    "success": true,
+    "data": {
+        "requested_date": "2026-12-19",
+        "base": "EUR",
+        "as_of": "2026-12-19T00:00:00Z",
+        "rates": {
+            "USD": 1.0704345964461572
+        },
+        "fallback_dates": {
+            "EUR": "2026-12-18"
+        }
+    }
+}

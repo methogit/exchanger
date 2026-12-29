@@ -260,6 +260,7 @@ Commercial services take an HTTP client, a request factory (both can be `null`),
 | `Exchanger\Service\CurrencyDataFeed`           | `api_key`       |                       |
 | `Exchanger\Service\CurrencyLayer`              | `access_key`    | `enterprise` (bool)   |
 | `Exchanger\Service\ExchangeRatesApi`           | `access_key`    |                       |
+| `Exchanger\Service\ExchangeratesDev`           | `api_key`       |                       |
 | `Exchanger\Service\Fixer`                      | `access_key`    |                       |
 | `Exchanger\Service\FixerApiLayer`              | `api_key`       |                       |
 | `Exchanger\Service\Forge`                      | `api_key`       |                       |

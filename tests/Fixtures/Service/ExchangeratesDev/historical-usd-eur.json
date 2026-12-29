@@ -1,0 +1,11 @@
+{
+    "success": true,
+    "data": {
+        "requested_date": "2024-01-15",
+        "base": "USD",
+        "as_of": "2024-01-15T00:00:00Z",
+        "rates": {
+            "EUR": 0.9137
+        }
+    }
+}

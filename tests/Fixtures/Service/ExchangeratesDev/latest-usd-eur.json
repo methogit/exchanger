@@ -1,0 +1,9 @@
+{
+    "success": true,
+    "data": {
+        "base": "USD",
+        "quote": "EUR",
+        "rate": 0.9355,
+        "as_of": "2026-12-22T00:00:00Z"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "success": false,
+    "error": {
+        "code": "invalid_asset",
+        "message": "The requested currency asset ZZZ is not supported."
+    }
+}

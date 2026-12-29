@@ -1,0 +1,7 @@
+{
+    "success": false,
+    "error": {
+        "code": "rate_unavailable",
+        "message": "DEM is retired and is available through historical rates, not latest rates."
+    }
+}
